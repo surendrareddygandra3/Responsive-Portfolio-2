@@ -3,94 +3,547 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Surendra Reddy Gandra - Portfolio</title>
-    <meta name="description" content="Welcome to the portfolio of Surendra Reddy Gandra, a recent graduate specializing in Python development and AI/ML. Explore my projects, skills, and certifications.">
-    <meta name="keywords" content="Surendra Reddy Gandra, portfolio, Python, AI, Machine Learning, web development">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surendra Reddy Gandra | Agentic AI Engineer</title>
+    <meta name="description" content="Premium portfolio of Surendra Reddy Gandra, Agentic AI Engineer building LangChain, LangGraph, FastAPI, RAG, vector database, and LLM systems.">
+    <meta name="keywords" content="Surendra Reddy Gandra, Agentic AI Engineer, LangChain, LangGraph, FastAPI, RAG, LLM, AI Agents">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="index.css">
-</head>   
+    <link rel="icon" href="assets/Professional-pic.png">
+</head>
 <body>
-    <svg width="0" height="0">
-        <filter id="gooey">
-            <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
-            <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0 
-                                                               0 1 0 0 0 
-                                                               0 0 1 0 0 
-                                                               0 0 0 18 -7" 
-                           result="gooey" />
-            <feBlend in="SourceGraphic" in2="gooey" operator="over" />
-        </filter>
-    </svg>
-    <header>
-        <div class="title">
-            <h1>PORTFO<span style="color: white;" class="neon">LIO</span></h1>
-        </div>
-        <nav>
-           <div class="nav-links">
-                <a href="index.html" class="link-button active">HOME</a>
-                <a href="about.html" class="link-button">ABOUT</a>
-                <a href="skills.html" class="link-button">SKILLS</a>
-                <a href="projects.html" class="link-button">PROJECTS</a>
-                <a href="certifications.html" class="link-button">CERTIFICATIONS</a>
-                <a href="contact.html" class="link-button">CONTACT</a>
-            </div>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="loader" aria-hidden="true">
+        <div class="loader-core"></div>
+        <span>Initializing AI portfolio</span>
+    </div>
+
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="site-bg" aria-hidden="true">
+        <canvas id="particles" aria-hidden="true"></canvas>
+        <div class="grid-layer"></div>
+        <div class="noise-layer"></div>
+    </div>
+
+    <header class="navbar" id="navbar">
+        <a href="#home" class="brand" aria-label="Surendra Reddy Gandra home">
+            <span class="brand-mark">SR</span>
+            <span>Surendra Reddy Gandra</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-links" aria-label="Primary navigation">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <div class="content-container">
-        <div class="text-content">
-            <h1>Hello, Myself</h1>  
-            <div class="name">
-                <h1><span class="typing-text">Surendra Reddy Gandra</span></h1>
-            </div>
-            <h1>Recent(2024) Graduate excited to bring my tech skills into the professional world.</h1>
+    <main id="main">
+        <section class="hero section" id="home">
+            <div class="hero-grid">
+                <div class="hero-copy reveal stagger-1" style="--delay:0.06s">
+                    <div class="eyebrow">
+                        <span class="live-dot"></span>
+                        Agentic AI Engineer
+                    </div>
+                    <h1>Surendra Reddy Gandra</h1>
+                    <p class="typing-line">
+                        <span id="typingText">Building AI Agents</span>
+                    </p>
+                    <p class="hero-subtitle">
+                        Building scalable AI systems using LangChain, LangGraph, FastAPI, RAG pipelines, vector databases, and modern LLM engineering.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="assets/Surendra_Reddy_Agentic_AI_Developer.pdf" class="btn btn-secondary" download>Download Resume</a>
+                        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                    </div>
+                    <div class="hero-metrics" aria-label="Professional highlights">
+                        <div>
+                            <strong>40%</strong>
+                            <span>Manual effort reduced</span>
+                        </div>
+                        <div>
+                            <strong>30%</strong>
+                            <span>Task accuracy improved</span>
+                        </div>
+                        <div>
+                            <strong>25%</strong>
+                            <span>Latency optimized</span>
+                        </div>
+                    </div>
+                </div>
 
-            <button class="download-button">
-                <a href="assets/Surendra_Reddy_Gandra_Python_Developer.pdf" class="download-button" download="Surendra_Reddy_Resume.pdf">
-                    DOWNLOAD RESUME
-                </a>
-            </button>
-        </div>
+                <div class="hero-visual reveal stagger-2" style="--delay:0.12s">
+                    <div class="profile-shell">
+                        <div class="profile-ring"></div>
+                        <img src="assets/Professional-pic.png" alt="Portrait of Surendra Reddy Gandra" loading="lazy">
+                        <div class="status-chip">
+                            <i class="fa-solid fa-bolt"></i>
+                            Available for AI engineering roles
+                        </div>
+                    </div>
+                    <div class="floating-card card-agent">
+                        <span>Agent Graph</span>
+                        <strong>LangGraph + RAG</strong>
+                    </div>
+                    <div class="floating-card card-api">
+                        <span>Backend</span>
+                        <strong>FastAPI Systems</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <div class="profile-pic">
-            <img src="assets/Profile_pic.jpeg" alt="Profile Picture of Surendra Reddy Gandra" loading="lazy">
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/surendra-reddy-gandra/" class="social-button" aria-label="LinkedIn Profile">
-                    <i class="fab fa-linkedin"></i>
-                    <span class="tooltip">LinkedIn</span>
+        <section class="section about-section" id="about">
+            <div class="section-heading reveal">
+                <span>About</span>
+                <h2>Engineering intelligent systems with production discipline.</h2>
+            </div>
+            <div class="about-layout">
+                <article class="glass-panel about-copy reveal">
+                    <p>
+                        I am an Agentic AI Engineer focused on building intelligent AI systems, multi-agent workflows, RAG pipelines, and scalable backend applications.
+                    </p>
+                    <p>
+                        I specialize in LangChain, LangGraph, FastAPI, vector databases, and modern Generative AI engineering. My focus is on creating production-ready AI applications with high performance, contextual intelligence, and scalable architecture.
+                    </p>
+                </article>
+                <div class="about-stack reveal">
+                    <div class="signal-card">
+                        <i class="fa-solid fa-diagram-project"></i>
+                        <span>Multi-agent architecture</span>
+                    </div>
+                    <div class="signal-card">
+                        <i class="fa-solid fa-database"></i>
+                        <span>Retrieval augmented systems</span>
+                    </div>
+                    <div class="signal-card">
+                        <i class="fa-solid fa-server"></i>
+                        <span>Scalable AI backends</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading reveal">
+                <span>Skills</span>
+                <h2>A focused stack for agentic AI, LLM apps, and backend engineering.</h2>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card reveal">
+                    <i class="fa-solid fa-network-wired"></i>
+                    <h3>Agentic AI</h3>
+                    <div class="badge-list">
+                        <span>LangChain</span><span>LangGraph</span><span>LangSmith</span><span>Prompt Engineering</span><span>Multi-Agent Systems</span><span>RAG Pipelines</span>
+                    </div>
+                </article>
+                <article class="skill-card reveal">
+                    <i class="fa-brands fa-python"></i>
+                    <h3>Backend Engineering</h3>
+                    <div class="badge-list">
+                        <span>Python</span><span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>Microservices</span>
+                    </div>
+                </article>
+                <article class="skill-card reveal">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>LLM & Generative AI</h3>
+                    <div class="badge-list">
+                        <span>Gemini API</span><span>Hugging Face</span><span>NLP</span><span>Generative AI</span><span>LLM Engineering</span>
+                    </div>
+                </article>
+                <article class="skill-card reveal">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <h3>Databases & Vector Stores</h3>
+                    <div class="badge-list">
+                        <span>MongoDB</span><span>PostgreSQL</span><span>SQL</span><span>FAISS</span><span>ChromaDB</span>
+                    </div>
+                </article>
+                <article class="skill-card reveal wide-card">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <h3>Developer Tools</h3>
+                    <div class="badge-list">
+                        <span>Docker</span><span>GitHub</span><span>Postman</span><span>Swagger</span><span>Cursor AI</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="experience">
+            <div class="section-heading reveal">
+                <span>Experience</span>
+                <h2>Building autonomous workflows and AI-backed backend systems.</h2>
+            </div>
+            <div class="timeline reveal">
+                <div class="timeline-node"></div>
+                <article class="glass-panel experience-card">
+                    <div class="experience-top">
+                        <div>
+                            <h3>Associate Software Engineer</h3>
+                            <p>Zennial Pro Pvt. Ltd.</p>
+                        </div>
+                        <span>April 2025 - Present</span>
+                    </div>
+                    <ul>
+                        <li>Architected agentic AI systems using LangGraph and LangChain.</li>
+                        <li>Built autonomous AI workflows reducing manual intervention by 40%.</li>
+                        <li>Improved task accuracy by 30% across AI-assisted workflows.</li>
+                        <li>Engineered scalable RAG pipelines and reduced response latency by 25%.</li>
+                        <li>Worked with Python, FastAPI, MongoDB, and LLM workflows.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="section-heading reveal">
+                <span>Featured Projects</span>
+                <h2>Production-minded AI projects with measurable engineering impact.</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card featured reveal stagger-2" style="--delay:0.14s">
+                    <div class="project-header">
+                        <span>01</span>
+                        <i class="fa-solid fa-microphone-lines"></i>
+                    </div>
+                    <h3>VOXERA - Voice Agent E-Commerce Platform</h3>
+                    <p>Voice-driven AI commerce platform using Google STT/TTS, LangChain workflows, FastAPI, and RAG pipelines.</p>
+                    <ul>
+                        <li>Voice AI interactions</li>
+                        <li>Conversational commerce</li>
+                        <li>Context-aware recommendations</li>
+                        <li>Async FastAPI backend</li>
+                        <li>Reduced latency by 25%</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span>Python</span><span>FastAPI</span><span>LangChain</span><span>Gemini API</span><span>MongoDB</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/SurendraReddy3" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#contact"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal stagger-3" style="--delay:0.18s">
+                    <div class="project-header">
+                        <span>02</span>
+                        <i class="fa-solid fa-square-parking"></i>
+                    </div>
+                    <h3>Smart Parking Finder Management System</h3>
+                    <p>Real-time parking booking backend platform using FastAPI and MongoDB.</p>
+                    <ul>
+                        <li>JWT authentication</li>
+                        <li>Role-based access</li>
+                        <li>Optimized slot allocation</li>
+                        <li>Concurrent load optimization</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span>Python</span><span>FastAPI</span><span>MongoDB</span><span>JWT</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/SurendraReddy3" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#contact"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal stagger-4" style="--delay:0.22s">
+                    <div class="project-header">
+                        <span>03</span>
+                        <i class="fa-solid fa-hand-pointer"></i>
+                    </div>
+                    <h3>Gesture-Driven Presentation Control</h3>
+                    <p>Computer vision system using OpenCV and MediaPipe for gesture-based slide navigation.</p>
+                    <ul>
+                        <li>Hand tracking</li>
+                        <li>Gesture recognition</li>
+                        <li>Performance optimization</li>
+                        <li>Real-time responsiveness</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span>Python</span><span>OpenCV</span><span>MediaPipe</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/SurendraReddy3/Gesture-Driven-Presentation-Control" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#contact"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="certifications">
+            <div class="section-heading reveal">
+                <span>Certifications</span>
+                <h2>Continuous learning across GenAI, MCP, Python, and data systems.</h2>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card reveal">Tata GenAI Powered Data Analytics Job Simulation</div>
+                <div class="cert-card reveal">Introduction to Model Context Protocol - Anthropic</div>
+                <div class="cert-card reveal">Certified Associate Software Engineer (Python & AI/LLM) - micro1</div>
+                <div class="cert-card reveal">Generative AI Mastermind - Outskill</div>
+                <div class="cert-card reveal">LangChain Fundamentals</div>
+                <div class="cert-card reveal">Getting Started with LLMs</div>
+                <div class="cert-card reveal">Python Programming - HackerRank</div>
+                <div class="cert-card reveal">SQL - HackerRank</div>
+            </div>
+        </section>
+
+        <section class="section github-section" id="github">
+            <div class="section-heading reveal">
+                <span>GitHub</span>
+                <h2>Developer footprint and repository showcase.</h2>
+            </div>
+            <div class="github-counters reveal">
+                <div>
+                    <strong class="counter" data-target="3">0</strong>
+                    <span>Featured builds</span>
+                </div>
+                <div>
+                    <strong class="counter" data-target="20">0</strong>
+                    <span>AI and backend skills</span>
+                </div>
+                <div>
+                    <strong class="counter" data-target="8">0</strong>
+                    <span>Certifications</span>
+                </div>
+            </div>
+            <div class="github-layout">
+                <article class="glass-panel github-card reveal">
+                    <div class="github-profile">
+                        <i class="fa-brands fa-github"></i>
+                        <div>
+                            <h3>@SurendraReddy3</h3>
+                            <p>AI engineering, backend systems, and computer vision projects.</p>
+                        </div>
+                    </div>
+                    <img class="github-stats" src="https://github-readme-stats.vercel.app/api?username=SurendraReddy3&show_icons=true&theme=transparent&hide_border=true&title_color=8be9ff&text_color=d8e5ff&icon_color=8a7cff" alt="GitHub statistics for SurendraReddy3" loading="lazy">
+                </article>
+                <article class="glass-panel graph-card reveal">
+                    <img src="https://github-readme-activity-graph.vercel.app/graph?username=SurendraReddy3&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="GitHub contribution graph for SurendraReddy3" loading="lazy">
+                </article>
+            </div>
+            <div class="repo-row">
+                <a class="repo-card reveal" href="https://github.com/SurendraReddy3/Gesture-Driven-Presentation-Control" target="_blank" rel="noreferrer">
+                    <span>Computer Vision</span>
+                    <strong>Gesture-Driven Presentation Control</strong>
                 </a>
-                <a href="https://github.com/SurendraReddy3" class="social-button" aria-label="GitHub Profile">
-                    <i class="fab fa-github"></i>
-                    <span class="tooltip">GitHub</span>
+                <a class="repo-card reveal" href="https://github.com/SurendraReddy3" target="_blank" rel="noreferrer">
+                    <span>Backend AI</span>
+                    <strong>FastAPI and LLM Systems</strong>
+                </a>
+                <a class="repo-card reveal" href="https://github.com/SurendraReddy3" target="_blank" rel="noreferrer">
+                    <span>Agentic AI</span>
+                    <strong>LangChain Workflows</strong>
                 </a>
             </div>
-            
-        </div>
-    </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="section-heading reveal">
+                <span>Contact</span>
+                <h2>Let us build reliable AI systems together.</h2>
+            </div>
+            <div class="contact-layout">
+                <article class="glass-panel contact-info reveal">
+                    <a href="mailto:surendrareddygandra3@gmail.com"><i class="fa-solid fa-envelope"></i> surendrareddygandra3@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/surendra-reddy-gandra/" target="_blank" rel="noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://github.com/SurendraReddy3" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <p><i class="fa-solid fa-location-dot"></i> Hyderabad, India</p>
+                </article>
+                <form class="glass-panel contact-form reveal" id="contactForm">
+                    <label>
+                        <span>Name</span>
+                        <input type="text" name="name" placeholder="Your name" required>
+                    </label>
+                    <label>
+                        <span>Email</span>
+                        <input type="email" name="email" placeholder="you@company.com" required>
+                    </label>
+                    <label>
+                        <span>Message</span>
+                        <textarea name="message" rows="5" placeholder="Tell me about the AI role or project..." required></textarea>
+                    </label>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div></div>
+        <p>Designed & Built by Surendra Reddy Gandra</p>
+    </footer>
 
     <script>
-        const gooeyCursor = document.createElement("div");
-        gooeyCursor.className = "gooey-cursor";
-        document.body.appendChild(gooeyCursor);
+        // Particle background (lightweight)
+        (function(){
+            const canvas = document.getElementById('particles');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let w, h, particles;
+            const DPR = Math.max(1, window.devicePixelRatio || 1);
+            function resize(){
+                w = canvas.width = Math.floor(window.innerWidth * DPR);
+                h = canvas.height = Math.floor(window.innerHeight * DPR);
+                canvas.style.width = window.innerWidth + 'px';
+                canvas.style.height = window.innerHeight + 'px';
+                ctx.scale(DPR, DPR);
+            }
+            function rand(min, max){ return Math.random() * (max - min) + min; }
+            function init(){
+                particles = Array.from({length: Math.floor((window.innerWidth/140))}, () => ({
+                    x: rand(0, window.innerWidth),
+                    y: rand(0, window.innerHeight),
+                    r: rand(0.6, 2.2),
+                    vx: rand(-0.25, 0.25),
+                    vy: rand(-0.15, 0.15),
+                    alpha: rand(0.06, 0.25)
+                }));
+            }
+            function tick(){
+                ctx.clearRect(0,0,canvas.width,canvas.height);
+                particles.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < -10) p.x = window.innerWidth + 10;
+                    if (p.x > window.innerWidth + 10) p.x = -10;
+                    if (p.y < -10) p.y = window.innerHeight + 10;
+                    if (p.y > window.innerHeight + 10) p.y = -10;
+                    ctx.beginPath();
+                    ctx.fillStyle = `rgba(105,242,255,${p.alpha})`;
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
+                    ctx.fill();
+                });
+                requestAnimationFrame(tick);
+            }
+            window.addEventListener('resize', ()=>{ resize(); init(); });
+            resize(); init(); tick();
+        })();
 
-        document.addEventListener("mousemove", (e) => {
-            gooeyCursor.style.transform = `translate3d(${e.clientX - 25}px, ${e.clientY - 25}px, 0)`; 
+        const loader = document.querySelector(".loader");
+        window.addEventListener("load", () => {
+            setTimeout(() => loader.classList.add("hidden"), 500);
         });
 
-        // Optional: Add a scale effect on hover
-        document.querySelectorAll('.link-button').forEach(button => {
-            button.addEventListener('mouseenter', () => {
-                gooeyCursor.style.transform += ' scale(1.5)'; // Increase size on hover
-            });
-            button.addEventListener('mouseleave', () => {
-                gooeyCursor.style.transform += ' scale(2)'; // Reset size
+        const cursorGlow = document.querySelector(".cursor-glow");
+        window.addEventListener("pointermove", (event) => {
+            cursorGlow.style.setProperty("--x", `${event.clientX}px`);
+            cursorGlow.style.setProperty("--y", `${event.clientY}px`);
+        });
+
+        const toggle = document.querySelector(".menu-toggle");
+        const nav = document.querySelector(".nav-links");
+        toggle.addEventListener("click", () => {
+            const isOpen = nav.classList.toggle("open");
+            toggle.setAttribute("aria-expanded", isOpen);
+        });
+
+        document.querySelectorAll(".nav-links a").forEach((link) => {
+            link.addEventListener("click", () => {
+                nav.classList.remove("open");
+                toggle.setAttribute("aria-expanded", "false");
             });
         });
-    </script> 
-    <footer>
-        <p>&copy; 2024 Surendra Reddy Gandra. All rights reserved.</p>
-    </footer>
+
+        const phrases = [
+            "Building AI Agents",
+            "Engineering RAG Pipelines",
+            "Creating LLM Systems",
+            "Developing AI Workflows",
+            "FastAPI Backend Engineering"
+        ];
+        const typingText = document.getElementById("typingText");
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let deleting = false;
+
+        function typeLoop() {
+            const phrase = phrases[phraseIndex];
+            typingText.textContent = phrase.slice(0, charIndex);
+            if (!deleting && charIndex < phrase.length) {
+                charIndex += 1;
+                setTimeout(typeLoop, 70);
+                return;
+            }
+            if (!deleting && charIndex === phrase.length) {
+                deleting = true;
+                setTimeout(typeLoop, 1300);
+                return;
+            }
+            if (deleting && charIndex > 0) {
+                charIndex -= 1;
+                setTimeout(typeLoop, 35);
+                return;
+            }
+            deleting = false;
+            phraseIndex = (phraseIndex + 1) % phrases.length;
+            setTimeout(typeLoop, 250);
+        }
+        typeLoop();
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.16 });
+        document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
+
+        const sections = document.querySelectorAll("main section[id]");
+        const navLinks = document.querySelectorAll(".nav-links a");
+        const activeObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach((link) => {
+                        link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
+                    });
+                }
+            });
+        }, { rootMargin: "-40% 0px -52% 0px" });
+        sections.forEach((section) => activeObserver.observe(section));
+
+        const counters = document.querySelectorAll(".counter");
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) {
+                    return;
+                }
+                const counter = entry.target;
+                const target = Number(counter.dataset.target);
+                let current = 0;
+                const step = Math.max(1, Math.round(target / 32));
+                const tick = () => {
+                    current = Math.min(target, current + step);
+                    counter.textContent = current;
+                    if (current < target) {
+                        requestAnimationFrame(tick);
+                    }
+                };
+                tick();
+                counterObserver.unobserve(counter);
+            });
+        }, { threshold: 0.5 });
+        counters.forEach((counter) => counterObserver.observe(counter));
+
+        document.getElementById("contactForm").addEventListener("submit", (event) => {
+            event.preventDefault();
+            const formData = new FormData(event.currentTarget);
+            const subject = encodeURIComponent(`Portfolio inquiry from ${formData.get("name")}`);
+            const body = encodeURIComponent(`${formData.get("message")}\n\nFrom: ${formData.get("name")} (${formData.get("email")})`);
+            window.location.href = `mailto:surendrareddygandra3@gmail.com?subject=${subject}&body=${body}`;
+        });
+    </script>
 </body>
 </html>
